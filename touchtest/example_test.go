@@ -7,7 +7,7 @@ import (
 	"fmt"
 
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/touchstone/touchtest"
+	"github.com/rdkcentral/touchstone/touchtest"
 )
 
 // exampleT stands in for a *testing.T so the example can run outside a

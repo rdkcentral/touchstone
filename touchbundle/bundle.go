@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/xmidt-org/touchstone"
+	"github.com/rdkcentral/touchstone"
 	"go.uber.org/fx"
 	"go.uber.org/multierr"
 )

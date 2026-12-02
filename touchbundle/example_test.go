@@ -8,8 +8,8 @@ import (
 
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/testutil"
-	"github.com/xmidt-org/touchstone"
-	"github.com/xmidt-org/touchstone/touchbundle"
+	"github.com/rdkcentral/touchstone"
+	"github.com/rdkcentral/touchstone/touchbundle"
 	"go.uber.org/fx"
 )
 

@@ -14,10 +14,10 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/testutil"
 	dto "github.com/prometheus/client_model/go"
+	"github.com/rdkcentral/touchstone"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"github.com/xmidt-org/httpaux/client"
-	"github.com/xmidt-org/touchstone"
 )
 
 // newTestFactory creates an isolated touchstone.Factory backed by a fresh registry.
