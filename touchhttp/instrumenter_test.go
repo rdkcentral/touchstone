@@ -5,8 +5,8 @@ package touchhttp
 import (
 	"testing"
 
+	"github.com/rdkcentral/touchstone"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/touchstone"
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxtest"
 )

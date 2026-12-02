@@ -26,7 +26,7 @@ permissions:
 jobs:
   ci:
     # yamllint disable-line
-    uses: xmidt-org/shared-go/.github/workflows/ci.yml@53772ea233f1e896d84025a1c967720a16544b5b # v4.13.18
+    uses: rdkcentral/shared-go/.github/workflows/ci.yml@50dfedc09d754fd63afa8a1962ac84205e8a9715 # v5.0.0
     with:
       release-type:   library
       yaml-lint-skip: false

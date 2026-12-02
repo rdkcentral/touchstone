@@ -7,7 +7,7 @@ import (
 	"github.com/go-kit/kit/metrics"
 	promkit "github.com/go-kit/kit/metrics/prometheus"
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/xmidt-org/touchstone"
+	"github.com/rdkcentral/touchstone"
 	"go.uber.org/fx"
 )
 

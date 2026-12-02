@@ -1,4 +1,4 @@
-module github.com/xmidt-org/touchstone
+module github.com/rdkcentral/touchstone
 
 go 1.26.0
 

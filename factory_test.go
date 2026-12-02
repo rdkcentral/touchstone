@@ -8,8 +8,8 @@ import (
 	"testing"
 
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/touchstone/touchtest"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/touchstone/touchtest"
 )
 
 type FactoryTestSuite struct {

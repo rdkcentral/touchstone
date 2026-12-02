@@ -2,11 +2,15 @@
 
 Touchstone is an integration between [go.uber.org/fx](https://pkg.go.dev/go.uber.org/fx) and [prometheus](https://prometheus.io/).
 
-[![Build Status](https://github.com/xmidt-org/touchstone/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/touchstone/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/touchstone/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/touchstone?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/touchstone/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/touchstone.svg)](https://github.com/xmidt-org/touchstone/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/touchstone)](https://pkg.go.dev/github.com/xmidt-org/touchstone)
+[![Build Status](https://github.com/rdkcentral/touchstone/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/touchstone/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/touchstone/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/touchstone.svg)](https://github.com/rdkcentral/touchstone/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/touchstone)](https://pkg.go.dev/github.com/rdkcentral/touchstone)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/touchstone](https://github.com/xmidt-org/touchstone).
+> The Go module path is now `github.com/rdkcentral/touchstone`. To migrate, change
+> imports of `github.com/xmidt-org/touchstone` to `github.com/rdkcentral/touchstone`.
 
 ## Summary
 
@@ -44,17 +48,17 @@ By participating, you agree to this Code.
 ## Install
 
 ```
-go get github.com/xmidt-org/touchstone
+go get github.com/rdkcentral/touchstone
 ```
 
 ## Examples
 
-Runnable examples for each package are available in the [GoDoc](https://pkg.go.dev/github.com/xmidt-org/touchstone).
+Runnable examples for each package are available in the [GoDoc](https://pkg.go.dev/github.com/rdkcentral/touchstone).
 
 ## Releases
 
 Releases are produced automatically by [goreleaser](https://goreleaser.com/).  Release notes are generated
-from the commit history and published on the [GitHub Releases](https://github.com/xmidt-org/touchstone/releases) page.
+from the commit history and published on the [GitHub Releases](https://github.com/rdkcentral/touchstone/releases) page.
 
 ## Contributing
 
