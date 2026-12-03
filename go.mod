@@ -7,8 +7,8 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
 	github.com/prometheus/common v0.74.0
+	github.com/rdkcentral/httpaux v0.4.8
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/httpaux v0.4.7
 	go.uber.org/fx v1.24.0
 	go.uber.org/multierr v1.11.0
 	go.uber.org/zap v1.28.0

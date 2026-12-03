@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"github.com/prometheus/client_golang/prometheus"
+	"github.com/rdkcentral/httpaux"
+	"github.com/rdkcentral/httpaux/client"
+	"github.com/rdkcentral/httpaux/observe"
 	"github.com/rdkcentral/touchstone"
-	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/httpaux/client"
-	"github.com/xmidt-org/httpaux/observe"
 	"go.uber.org/fx"
 )
 
